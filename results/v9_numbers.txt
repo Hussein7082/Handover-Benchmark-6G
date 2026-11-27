@@ -1,0 +1,28 @@
+===== s1
+  J base: two-stage - CHO -1.18 ± 0.23 * | CHO - A3 +1.07 ± 0.27 * | two - A3 -0.11 ± 0.19
+  J_tail: two-stage - CHO -1.15 ± 0.22 * | CHO - A3 +1.14 ± 0.30 * | two - A3 -0.01 ± 0.21
+  CHO tuned [4.0, 10.0, 1]: prep 30.4 HO 6.11 HOF 0.01 RLF 0.08
+  ranking base: ['CHO', 'DDQN', 'A3', 'Two-stage GAT+TOPSIS + DAgger']
+  ranking ho-averse: ['CHO', 'DDQN', 'Two-stage GAT+TOPSIS + DAgger', 'A3']
+  ranking rlf-averse: ['CHO', 'A3', 'A2+A3', 'DDQN']
+  tail ranking: ['CHO', 'DDQN', 'A3', 'Two-stage GAT+TOPSIS + DAgger']
+  nocmd: two -0.17 ± 0.13 * CHO -0.17 ± 0.08 * ranking ['DDQN', 'A3', 'A2+A3']
+===== s2
+  J base: two-stage - CHO -2.12 ± 0.43 * | CHO - A3 +2.17 ± 0.31 * | two - A3 +0.05 ± 0.34
+  J_tail: two-stage - CHO -2.35 ± 0.45 * | CHO - A3 +2.14 ± 0.32 * | two - A3 -0.21 ± 0.34
+  CHO tuned [3.0, 12.0, 1]: prep 84.2 HO 7.94 HOF 0.03 RLF 0.15
+  ranking base: ['CHO', 'DDQN', 'Two-stage GAT+TOPSIS + DAgger', 'A3']
+  ranking ho-averse: ['CHO', 'DDQN', 'Two-stage GAT+TOPSIS + DAgger', 'A3']
+  ranking rlf-averse: ['CHO', 'DDQN', 'A3', 'A2+A3']
+  tail ranking: ['CHO', 'DDQN', 'A3', 'A2+A3']
+  nocmd: two -0.48 ± 0.20 * CHO -0.32 ± 0.10 * ranking ['DDQN', 'A3', 'A2+A3']
+===== s3
+  J base: two-stage - CHO +0.80 ± 0.40 * | CHO - A3 +1.33 ± 0.32 * | two - A3 +2.14 ± 0.44 *
+  J_tail: two-stage - CHO +0.32 ± 0.30 * | CHO - A3 +1.37 ± 0.31 * | two - A3 +1.69 ± 0.39 *
+  CHO tuned [5.0, 20.0, 1]: prep 169.2 HO 4.83 HOF 0.01 RLF 0.28
+  ranking base: ['Two-stage GAT+TOPSIS + DAgger', 'CHO', 'DDQN', 'GAT + differentiable TOPSIS + DAgger']
+  ranking ho-averse: ['Two-stage GAT+TOPSIS + DAgger', 'CHO', 'DDQN', 'GAT + differentiable TOPSIS + DAgger']
+  ranking rlf-averse: ['Two-stage GAT+TOPSIS + DAgger', 'CHO', 'DDQN', 'A3']
+  tail ranking: ['Two-stage GAT+TOPSIS + DAgger', 'CHO', 'DDQN', 'A3']
+  nocmd: two +0.59 ± 0.22 * CHO -0.56 ± 0.18 * ranking ['Two-stage GAT+TOPSIS + DAgger', 'DDQN', 'Velocity-adaptive TOPSIS']
+  CHO without the limit (5.0, 40.0, 2): J - A3 +1.27 ± 0.30 *, minus tuned CHO -0.07 ± 0.10, prep 251.4 HO 4.19

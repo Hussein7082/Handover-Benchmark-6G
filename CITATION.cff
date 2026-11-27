@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper below."
+title: "Handover-Benchmark-6G"
+authors:
+  - family-names: Taleb
+    given-names: Hussein
+    affiliation: "Lebanese International University"
+  - family-names: Ballout
+    given-names: Ali
+  - family-names: Midlej
+    given-names: Ali
+version: "1.0"
+date-released: "2026-11-27"
+license: MIT
+preferred-citation:
+  type: article
+  title: "A Fair Benchmark of Multi-Criteria and Learning-Based Handover Schemes Against Tuned 3GPP Events for 6G Networks"
+  authors:
+    - family-names: Taleb
+      given-names: Hussein
+    - family-names: Ballout
+      given-names: Ali
+    - family-names: Midlej
+      given-names: Ali
+  year: 2026

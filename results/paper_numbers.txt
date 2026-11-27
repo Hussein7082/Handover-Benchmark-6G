@@ -1,0 +1,71 @@
+== ranking (loss) ==
+s1 base top3: ['CHO', 'DDQN', 'A3']
+s1 ho-averse top3: ['CHO', 'DDQN', 'Two-stage GAT+TOPSIS + DAgger']
+s1 rlf-averse top3: ['CHO', 'A3', 'A2+A3']
+  s1 Two-stage GAT+TOPSIS + DAgger        base -0.11 ± 0.19 | ho +0.20 ± 0.18 * | rlf -0.55 ± 0.42 *
+  s1 Black-box GAT classifier + DAgger    base -1.40 ± 0.33 * | ho -0.57 ± 0.37 * | rlf -3.61 ± 0.59 *
+  s1 GAT + differentiable TOPSIS + DAgger base -1.42 ± 0.34 * | ho -0.64 ± 0.36 * | rlf -3.79 ± 0.70 *
+  s1 Entropy-TOPSIS                       base -2.10 ± 0.19 * | ho -2.16 ± 0.26 * | rlf -4.81 ± 0.56 *
+  s1 Velocity-adaptive TOPSIS             base -3.12 ± 0.30 * | ho -4.05 ± 0.38 * | rlf -7.27 ± 0.65 *
+  s1 CHO                                  base +1.07 ± 0.27 * | ho +1.66 ± 0.28 * | rlf +1.87 ± 0.35 *
+  s1 A2+A3                                base -0.12 ± 0.06 * | ho -0.11 ± 0.06 * | rlf +0.00 ± 0.00
+  s1 A5                                   base -5.03 ± 0.51 * | ho -3.99 ± 0.45 * | rlf -12.09 ± 1.18 *
+s2 base top3: ['CHO', 'DDQN', 'Two-stage GAT+TOPSIS + DAgger']
+s2 ho-averse top3: ['CHO', 'DDQN', 'Two-stage GAT+TOPSIS + DAgger']
+s2 rlf-averse top3: ['CHO', 'DDQN', 'A3']
+  s2 Two-stage GAT+TOPSIS + DAgger        base +0.05 ± 0.34 | ho +0.55 ± 0.43 * | rlf -0.12 ± 0.84
+  s2 Black-box GAT classifier + DAgger    base -1.11 ± 0.35 * | ho -0.20 ± 0.38 | rlf -2.95 ± 0.71 *
+  s2 GAT + differentiable TOPSIS + DAgger base -0.84 ± 0.32 * | ho -0.16 ± 0.39 | rlf -2.74 ± 0.64 *
+  s2 Entropy-TOPSIS                       base -1.48 ± 0.35 * | ho -1.64 ± 0.35 * | rlf -4.64 ± 0.78 *
+  s2 Velocity-adaptive TOPSIS             base -2.11 ± 0.40 * | ho -2.74 ± 0.52 * | rlf -5.44 ± 0.86 *
+  s2 CHO                                  base +2.17 ± 0.31 * | ho +2.68 ± 0.28 * | rlf +4.60 ± 0.72 *
+  s2 A2+A3                                base -0.02 ± 0.02 | ho -0.01 ± 0.03 | rlf -0.03 ± 0.04
+  s2 A5                                   base -5.29 ± 0.36 * | ho -4.12 ± 0.36 * | rlf -12.56 ± 0.82 *
+  s2 A3 + time condition                  base -0.42 ± 0.29 * | ho -0.42 ± 0.29 * | rlf -0.92 ± 0.67 *
+s3 base top3: ['Two-stage GAT+TOPSIS + DAgger', 'CHO', 'DDQN']
+s3 ho-averse top3: ['Two-stage GAT+TOPSIS + DAgger', 'CHO', 'DDQN']
+s3 rlf-averse top3: ['Two-stage GAT+TOPSIS + DAgger', 'CHO', 'DDQN']
+  s3 Two-stage GAT+TOPSIS + DAgger        base +2.14 ± 0.44 * | ho +2.38 ± 0.53 * | rlf +3.90 ± 0.95 *
+  s3 Black-box GAT classifier + DAgger    base -0.41 ± 0.52 | ho +0.08 ± 0.54 | rlf -0.68 ± 0.94
+  s3 GAT + differentiable TOPSIS + DAgger base +0.03 ± 0.49 | ho +0.43 ± 0.51 | rlf -0.17 ± 1.00
+  s3 Entropy-TOPSIS                       base -0.40 ± 0.40 * | ho -1.59 ± 0.45 * | rlf -1.24 ± 0.87 *
+  s3 Velocity-adaptive TOPSIS             base -0.73 ± 0.54 * | ho -0.50 ± 0.53 | rlf -2.87 ± 1.11 *
+  s3 CHO                                  base +1.33 ± 0.32 * | ho +1.69 ± 0.28 * | rlf +2.72 ± 0.75 *
+  s3 A2+A3                                base -0.07 ± 0.05 * | ho -0.05 ± 0.04 * | rlf -0.14 ± 0.11 *
+  s3 A5                                   base -3.41 ± 0.43 * | ho -2.12 ± 0.46 * | rlf -9.36 ± 0.95 *
+  s3 A3 + time condition                  base -0.66 ± 0.46 * | ho -0.71 ± 0.46 * | rlf -1.52 ± 1.10 *
+A3 params {'s1': [2.0, 1], 's2': [2.0, 1], 's3': [3.0, 1]} nocmd {'s1': [4.0, 1], 's2': [3.0, 1], 's3': [5.0, 1]}
+A2 params {'s1': [-54.0, 2.0, 1], 's2': [-40.0, 2.0, 1], 's3': [-58.0, 3.0, 1]}
+s2 HOF/min A3 vs A3+time 0.91 1.02
+s3 HOF/min A3 vs A3+time 0.74 0.97
+== weak / default ==
+s1 {'0 dB / 100 ms': (29.4, 64.0), '1 dB / 100 ms': (14.8, 41.0), '2 dB / 100 ms': (9.1, 17.9)} default HOF% 32.3 tuned HOF% 4.0
+s2 {'0 dB / 100 ms': (36.9, 65.3), '1 dB / 100 ms': (18.0, 42.1), '2 dB / 100 ms': (10.6, 18.2)} default HOF% 39.6 tuned HOF% 8.6
+s3 {'0 dB / 100 ms': (43.1, 69.1), '1 dB / 100 ms': (19.9, 47.8), '2 dB / 100 ms': (10.9, 22.9)} default HOF% 29.9 tuned HOF% 10.1
+== table reference (two-stage gain) ==
+s1 loss {'0 dB / 100 ms': 3.34, '1 dB / 100 ms': 0.47, '2 dB / 100 ms': -0.11, 'default': 3.36, 'tuned': -0.11}
+s1 noloss {'0 dB / 100 ms': 4.27, '1 dB / 100 ms': 1.3, '2 dB / 100 ms': 0.22, 'default': -0.08, 'tuned': -0.17}
+s2 loss {'0 dB / 100 ms': 4.55, '1 dB / 100 ms': 0.98, '2 dB / 100 ms': 0.05, 'default': 3.72, 'tuned': 0.05}
+s2 noloss {'0 dB / 100 ms': 5.36, '1 dB / 100 ms': 1.43, '2 dB / 100 ms': -0.05, 'default': -0.34, 'tuned': -0.48}
+s3 loss {'0 dB / 100 ms': 9.06, '1 dB / 100 ms': 4.4, '2 dB / 100 ms': 2.66, 'default': 3.86, 'tuned': 2.14}
+s3 noloss {'0 dB / 100 ms': 8.34, '1 dB / 100 ms': 3.57, '2 dB / 100 ms': 1.71, 'default': 0.69, 'tuned': 0.59}
+range -0.48 9.06
+== trade-off ==
+s1 A3 HO tuned/default 9.13 5.93 fail tuned/default 0.4 2.05 | CHO prep 30.4 HO 6.11 | CHO sig -0.03 ± 0.24 [4.0, 6.0, 1]
+s2 A3 HO tuned/default 10.59 6.53 fail tuned/default 0.99 2.85 | CHO prep 84.2 HO 7.94 | CHO sig +0.57 ± 0.27 * [4.0, 6.0, 1]
+s3 A3 HO tuned/default 7.21 5.54 fail tuned/default 0.75 1.71 | CHO prep 169.2 HO 4.83 | CHO sig -0.34 ± 0.35 [6.0, 6.0, 1]
+== multi-carrier ==
+s2 LEO share two/A3 0.087 0.001 thr 15.59 15.52 thr5 5.25 5.68
+  afo minus_A3 +2.74 ± 0.43 * two minus afo -2.70 ± 0.47 * thr5 2.88 thr 17.36 LEO 0.36 setting [24.0, 3.0, 1] {'base': [24.0, 3.0, 1], 'ho-averse': [21.0, 3.0, 1], 'rlf-averse': [24.0, 2.0, 1]}
+  nocmd afo minus_A3 +1.43 ± 0.26 * two minus afo -1.91 ± 0.33 *
+s3 LEO share two/A3 0.457 0.135 thr 6.72 6.23 thr5 1.61 2.06
+  afo minus_A3 +2.89 ± 0.49 * two minus afo -0.76 ± 0.44 * thr5 1.03 thr 8.23 LEO 0.73 setting [24.0, 4.0, 1] {'base': [24.0, 4.0, 1], 'ho-averse': [24.0, 4.0, 1], 'rlf-averse': [24.0, 3.0, 1]}
+  nocmd afo minus_A3 +2.08 ± 0.43 * two minus afo -1.49 ± 0.36 *
+== sensitivity (no loss) ==
+s1 {'base': 'DDQN', 'ho-averse': 'DDQN', 'rlf-averse': 'DDQN'} two -0.17 ± 0.13 * CHO -0.17 ± 0.08 *
+s2 {'base': 'DDQN', 'ho-averse': 'DDQN', 'rlf-averse': 'A3'} two -0.48 ± 0.20 * CHO -0.32 ± 0.10 *
+s3 {'base': 'Two-stage GAT+TOPSIS + DAgger', 'ho-averse': 'Two-stage GAT+TOPSIS + DAgger', 'rlf-averse': 'Two-stage GAT+TOPSIS + DAgger'} two +0.59 ± 0.22 * CHO -0.56 ± 0.18 *
+== complexity ==
+s1 {'Entropy-TOPSIS': 0.0087, 'Velocity-adaptive TOPSIS': 0.0083, 'Two-stage GAT+TOPSIS + DAgger': 0.03, 'Black-box GAT classifier + DAgger': 0.0232, 'GAT + differentiable TOPSIS + DAgger': 0.0318}
+s2 {'Entropy-TOPSIS': 0.0086, 'Velocity-adaptive TOPSIS': 0.0082, 'Two-stage GAT+TOPSIS + DAgger': 0.0367, 'Black-box GAT classifier + DAgger': 0.0291, 'GAT + differentiable TOPSIS + DAgger': 0.0394}
+s3 {'Entropy-TOPSIS': 0.0094, 'Velocity-adaptive TOPSIS': 0.0098, 'Two-stage GAT+TOPSIS + DAgger': 0.0376, 'Black-box GAT classifier + DAgger': 0.0289, 'GAT + differentiable TOPSIS + DAgger': 0.0397}

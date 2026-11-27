@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.log
+outputs/
+v*/data.pkl
+v*/bench6_raw_*.pkl
+v*/params_*_s?.pkl
+!v*/params_*_dag_s?.pkl
+!v*/params_ddqn_s?.pkl
+*.done

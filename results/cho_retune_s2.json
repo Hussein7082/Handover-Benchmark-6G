@@ -1,0 +1,156 @@
+{
+ "base": {
+  "published": [
+   3.0,
+   12.0,
+   1
+  ],
+  "j_published": 12.884565704826057,
+  "final": [
+   3.0,
+   12.0,
+   1
+  ],
+  "j_final": 12.884565704826057,
+  "unconstrained": [
+   3.0,
+   12.0,
+   1
+  ],
+  "j_unconstrained": 12.884565704826057,
+  "prep_val_final": 75.91836734693878,
+  "prep_val_unconstrained": 75.91836734693878
+ },
+ "ho-averse": {
+  "published": [
+   6.0,
+   16.0,
+   1
+  ],
+  "j_published": 10.595339893966303,
+  "final": [
+   6.0,
+   16.0,
+   1
+  ],
+  "j_final": 10.595339893966303,
+  "unconstrained": [
+   6.0,
+   16.0,
+   1
+  ],
+  "j_unconstrained": 10.595339893966303,
+  "prep_val_final": 96.27551020408163,
+  "prep_val_unconstrained": 96.27551020408163
+ },
+ "rlf-averse": {
+  "published": [
+   3.0,
+   12.0,
+   1
+  ],
+  "j_published": 12.228589028441217,
+  "final": [
+   3.0,
+   12.0,
+   1
+  ],
+  "j_final": 12.228589028441217,
+  "unconstrained": [
+   3.0,
+   12.0,
+   1
+  ],
+  "j_unconstrained": 12.228589028441217,
+  "prep_val_final": 75.91836734693878,
+  "prep_val_unconstrained": 75.91836734693878
+ },
+ "tail": {
+  "published": [
+   3.0,
+   12.0,
+   1
+  ],
+  "j_published": 7.87655423635629,
+  "final": [
+   3.0,
+   12.0,
+   1
+  ],
+  "j_final": 7.87655423635629,
+  "unconstrained": [
+   3.0,
+   12.0,
+   1
+  ],
+  "j_unconstrained": 7.87655423635629,
+  "prep_val_final": 75.91836734693878,
+  "prep_val_unconstrained": 75.91836734693878
+ },
+ "sig_base": {
+  "published": [
+   4.0,
+   6.0,
+   1
+  ],
+  "j_published": 11.054082852835286,
+  "final": [
+   4.0,
+   6.0,
+   1
+  ],
+  "j_final": 11.054082852835286,
+  "unconstrained": [
+   4.0,
+   6.0,
+   1
+  ],
+  "j_unconstrained": 11.054082852835286,
+  "prep_val_final": 16.465014577259474,
+  "prep_val_unconstrained": 16.465014577259474
+ },
+ "sig_ho-averse": {
+  "published": [
+   4.0,
+   4.0,
+   1
+  ],
+  "j_published": 8.183184820097559,
+  "final": [
+   4.0,
+   4.0,
+   1
+  ],
+  "j_final": 8.183184820097559,
+  "unconstrained": [
+   4.0,
+   4.0,
+   1
+  ],
+  "j_unconstrained": 8.183184820097559,
+  "prep_val_final": 11.08600583090379,
+  "prep_val_unconstrained": 11.08600583090379
+ },
+ "sig_rlf-averse": {
+  "published": [
+   3.0,
+   6.0,
+   1
+  ],
+  "j_published": 9.20521000594811,
+  "final": [
+   3.0,
+   6.0,
+   1
+  ],
+  "j_final": 9.20521000594811,
+  "unconstrained": [
+   3.0,
+   6.0,
+   1
+  ],
+  "j_unconstrained": 9.20521000594811,
+  "prep_val_final": 22.04081632653061,
+  "prep_val_unconstrained": 22.04081632653061
+ }
+}
