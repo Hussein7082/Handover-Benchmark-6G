@@ -7,7 +7,7 @@ authors:
     affiliation: "Lebanese International University"
   - family-names: Ballout
     given-names: Ali
-  - family-names: Midlej
+  - family-names: Medlej
     given-names: Ali
 version: "1.0"
 date-released: "2026-11-27"
@@ -20,6 +20,6 @@ preferred-citation:
       given-names: Hussein
     - family-names: Ballout
       given-names: Ali
-    - family-names: Midlej
+    - family-names: Medlej
       given-names: Ali
   year: 2026

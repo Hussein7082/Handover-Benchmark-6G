@@ -2,7 +2,7 @@
 
 Code, trained models and results of the paper
 
-> H. Taleb, A. Ballout, and A. Midlej, "A Fair Benchmark of Multi-Criteria and Learning-Based Handover
+> H. Taleb, A. Ballout, and A. Medlej, "A Fair Benchmark of Multi-Criteria and Learning-Based Handover
 > Schemes Against Tuned 3GPP Events for 6G Networks," submitted.
 
 The paper compares eleven handover (HO) schemes under one protocol. All schemes share the same simulator,
