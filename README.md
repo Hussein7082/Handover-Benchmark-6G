@@ -58,6 +58,7 @@ QUICKB=1 LABEL=cmd python3 bench6.py s1
 | Figs. 1 and 2 | `make_figures.py` | `outputs/figures/` |
 | DDQN baseline (training and numbers) | `ddqn.py`, `ddqn_net.py`, `run_ddqn.sh`, `v11_numbers.py` | `v*/params_ddqn_s*.pkl`, `outputs/v11_numbers.txt` |
 | Numbers quoted in the text | `paper_numbers.py`, `v9_numbers.py`, `v11_numbers.py` | `outputs/*.txt` |
+| Appendix B, Table XII and Fig. 5 (calibration against TR 38.901, clause 7.8.1) | `validation.py`, `make_figures.py calibration` | `validation/calibration_results.json`, `outputs/figures/fig_calibration.pdf` |
 
 The two grid-edge scripts were run on the first, smaller grids, and they led to the final grids of
 `bench6.py`. With the final grids, they find no change.
@@ -71,6 +72,8 @@ The two grid-edge scripts were run on the first, smaller grids, and they led to 
 - `ddqn.py`, `ddqn_net.py`: the DDQN baseline (training in the simulator with the reward of the paper, and the Q-network).
 - `rollout6.py`: HO execution, CHO, failure model and metrics. `bench.py`, `bench6.py`: the benchmark.
 - `bench_summary.py`, `bench6_summary.py`: confidence intervals and paired differences.
+- `validation.py`: large-scale calibration of the radio model against the 21 companies of 3GPP R1-165974
+  (see `validation/README.md`).
 
 ## Retrain the models
 

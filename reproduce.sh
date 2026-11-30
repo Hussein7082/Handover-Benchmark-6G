@@ -4,7 +4,8 @@
 #   1) training data (the two-stage scheme picks its TOPSIS weights on the validation part),
 #   2) bench6.py: all schemes, default and tuned, main results, tail-aware objective, no command loss,
 #   3) A3 event with a frequency offset, CHO tuned with J_sig, CHO without the -15 dB limit,
-#   4) summaries, tables and figures (outputs/), and every number quoted in the paper.
+#   4) summaries, tables and figures (outputs/), and every number quoted in the paper,
+#   5) the large-scale calibration of the radio model against 3GPP (Appendix B).
 cd "$(dirname "$0")"
 mkdir -p outputs/figures
 export PAPER_DIR="$(pwd)/outputs"
@@ -44,6 +45,8 @@ for s in s1 s2 s3; do LABEL=cmd CMD_FAIL=1 python3 cho_retune.py $s > cho_$s.log
 python3 make_results.py s1 s2 s3 >> $L 2>&1
 FIG_DIR="$(pwd)/outputs/figures" python3 make_figures.py layout >> $L 2>&1
 FIG_DIR="$(pwd)/outputs/figures" python3 make_figures.py trace >> $L 2>&1
+python3 validation.py >> $L 2>&1                                  # large-scale calibration (TR 38.901, clause 7.8.1)
+FIG_DIR="$(pwd)/outputs/figures" python3 make_figures.py calibration >> $L 2>&1
 python3 paper_numbers.py > outputs/paper_numbers.txt 2>&1
 python3 v9_numbers.py > outputs/v9_numbers.txt 2>&1
 python3 v11_numbers.py > outputs/v11_numbers.txt 2>&1

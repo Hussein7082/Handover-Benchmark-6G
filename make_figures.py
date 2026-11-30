@@ -3,7 +3,9 @@ Fig. 1: network layout of S1, S2 and S3 (episode seed 300) with two sample UE tr
 Fig. 2: filtered RSRP of one UE around an A3 handover (S1, default A3: 3 dB, 200 ms).
 v9: simpler figures, one color and one marker per cell type, larger fonts.
 
-Usage: python make_figures.py [layout|trace|all]   (FIG_DIR sets the output folder)"""
+Appendix figure: large-scale calibration against 3GPP TR 38.901 clause 7.8.1 (run validation.py first).
+
+Usage: python make_figures.py [layout|trace|calibration|all]   (FIG_DIR sets the output folder)"""
 import os, sys
 import numpy as np
 import matplotlib
@@ -97,9 +99,46 @@ def fig_a3_trace():
           "condition slots", j + t0, "to", k + t0 - 1, "TTT slots", k - j)
 
 
+def fig_calibration():
+    """CDFs of the coupling gain and of the geometry (SINR) in the calibration drop of TR 38.901, against the
+    mean and the range of the 21 companies of R1-165974 (6 GHz)."""
+    import json
+    vdir = os.path.join(CODE, "validation")
+    ref = json.load(open(os.path.join(vdir, "r1_165974_uma_umi_6ghz.json")))
+    smp = np.load(os.path.join(vdir, "calibration_samples.npz"))
+    fig, axes = plt.subplots(1, 2, figsize=(3.45, 2.35), sharey=True)
+    for ax, key, lab in ((axes[0], "coupling_gain_db", "Coupling gain (dB)"), (axes[1], "sinr_db", "Geometry SINR (dB)")):
+        for name, col in (("UMa", BLUE), ("UMi", ORANGE)):
+            r = ref[f"{name}-6GHz"]
+            p = np.array([x["cdf_percent"] for x in r])
+            lo = np.array([x[key + "_min"] for x in r]); hi = np.array([x[key + "_max"] for x in r])
+            mean = np.array([x[key + "_mean"] for x in r])
+            ax.fill_betweenx(p, lo, hi, color=col, alpha=0.18, lw=0)
+            ax.plot(mean, p, "--", color=col, lw=0.9)
+            v = np.sort(smp[f"{name}_{'cg' if key == 'coupling_gain_db' else 'sinr'}"])
+            ax.plot(v, np.linspace(0, 100, len(v)), "-", color=col, lw=1.4, label=name)
+        ax.set_xlabel(lab); ax.set_ylim(0, 100)
+        ax.grid(color=GRIDC, lw=0.6); ax.set_axisbelow(True)
+    axes[0].set_xlim(-160, -60); axes[1].set_xlim(-15, 30)
+    axes[0].set_ylabel("CDF (%)")
+    from matplotlib.patches import Patch
+    from matplotlib.lines import Line2D
+    h = [Line2D([], [], color=BLUE, lw=1.4, label="UMa"), Line2D([], [], color=ORANGE, lw=1.4, label="UMi"),
+         Line2D([], [], color=INK2, lw=1.4, label="Simulator"), Line2D([], [], color=INK2, lw=0.9, ls="--", label="3GPP mean"),
+         Patch(color=INK2, alpha=0.25, lw=0, label="3GPP range")]
+    fig.legend(handles=h, loc="upper center", ncol=5, frameon=False, bbox_to_anchor=(0.5, 1.07), handlelength=1.4,
+               columnspacing=0.8, fontsize=7)
+    fig.tight_layout(w_pad=0.6)
+    fig.savefig(os.path.join(OUT, "fig_calibration.pdf"), bbox_inches="tight")
+    fig.savefig(os.path.join(OUT, "fig_calibration.png"), dpi=200, bbox_inches="tight")
+    plt.close(fig)
+
+
 if __name__ == "__main__":
     which = sys.argv[1] if len(sys.argv) > 1 else "all"
     if which in ("layout", "all"):
         fig_layout()
     if which in ("trace", "all"):
         fig_a3_trace()
+    if which in ("calibration", "all"):
+        fig_calibration()

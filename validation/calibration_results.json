@@ -1,0 +1,792 @@
+{
+ "UMa": {
+  "n_users": 34200,
+  "percentiles": {
+   "5": {
+    "coupling_gain_db": {
+     "sim": -150.81,
+     "ref_mean": -150.385,
+     "ref_min": -153.875,
+     "ref_max": -147.538
+    },
+    "sinr_db": {
+     "sim": -10.12,
+     "ref_mean": -9.478,
+     "ref_min": -13.04,
+     "ref_max": -6.782
+    },
+    "sir_db": {
+     "sim": -1.51,
+     "ref_mean": -0.974,
+     "ref_min": -1.351,
+     "ref_max": -0.602
+    }
+   },
+   "10": {
+    "coupling_gain_db": {
+     "sim": -145.25,
+     "ref_mean": -144.731,
+     "ref_min": -146.665,
+     "ref_max": -142.481
+    },
+    "sinr_db": {
+     "sim": -5.27,
+     "ref_mean": -4.628,
+     "ref_min": -6.081,
+     "ref_max": -3.297
+    },
+    "sir_db": {
+     "sim": -0.19,
+     "ref_mean": 0.14,
+     "ref_min": -0.142,
+     "ref_max": 0.257
+    }
+   },
+   "15": {
+    "coupling_gain_db": {
+     "sim": -140.81,
+     "ref_mean": -140.575,
+     "ref_min": -142.853,
+     "ref_max": -138.304
+    },
+    "sinr_db": {
+     "sim": -2.64,
+     "ref_mean": -2.147,
+     "ref_min": -3.343,
+     "ref_max": -1.472
+    },
+    "sir_db": {
+     "sim": 0.65,
+     "ref_mean": 1.064,
+     "ref_min": 0.732,
+     "ref_max": 1.622
+    }
+   },
+   "20": {
+    "coupling_gain_db": {
+     "sim": -137.18,
+     "ref_mean": -136.986,
+     "ref_min": -139.544,
+     "ref_max": -134.511
+    },
+    "sinr_db": {
+     "sim": -1.12,
+     "ref_mean": -0.68,
+     "ref_min": -1.555,
+     "ref_max": -0.188
+    },
+    "sir_db": {
+     "sim": 1.5,
+     "ref_mean": 1.96,
+     "ref_min": 1.604,
+     "ref_max": 2.435
+    }
+   },
+   "25": {
+    "coupling_gain_db": {
+     "sim": -133.92,
+     "ref_mean": -133.911,
+     "ref_min": -136.542,
+     "ref_max": -131.315
+    },
+    "sinr_db": {
+     "sim": 0.06,
+     "ref_mean": 0.419,
+     "ref_min": -0.226,
+     "ref_max": 1.361
+    },
+    "sir_db": {
+     "sim": 2.41,
+     "ref_mean": 2.931,
+     "ref_min": 2.463,
+     "ref_max": 3.393
+    }
+   },
+   "30": {
+    "coupling_gain_db": {
+     "sim": -130.95,
+     "ref_mean": -131.055,
+     "ref_min": -133.732,
+     "ref_max": -128.67
+    },
+    "sinr_db": {
+     "sim": 0.94,
+     "ref_mean": 1.412,
+     "ref_min": 0.737,
+     "ref_max": 2.354
+    },
+    "sir_db": {
+     "sim": 3.35,
+     "ref_mean": 3.922,
+     "ref_min": 3.453,
+     "ref_max": 4.376
+    }
+   },
+   "35": {
+    "coupling_gain_db": {
+     "sim": -128.36,
+     "ref_mean": -128.387,
+     "ref_min": -130.918,
+     "ref_max": -126.134
+    },
+    "sinr_db": {
+     "sim": 1.97,
+     "ref_mean": 2.429,
+     "ref_min": 1.727,
+     "ref_max": 3.324
+    },
+    "sir_db": {
+     "sim": 4.35,
+     "ref_mean": 4.954,
+     "ref_min": 4.451,
+     "ref_max": 5.443
+    }
+   },
+   "40": {
+    "coupling_gain_db": {
+     "sim": -125.71,
+     "ref_mean": -125.769,
+     "ref_min": -128.386,
+     "ref_max": -123.394
+    },
+    "sinr_db": {
+     "sim": 3.0,
+     "ref_mean": 3.505,
+     "ref_min": 2.881,
+     "ref_max": 4.137
+    },
+    "sir_db": {
+     "sim": 5.37,
+     "ref_mean": 6.028,
+     "ref_min": 5.483,
+     "ref_max": 6.376
+    }
+   },
+   "45": {
+    "coupling_gain_db": {
+     "sim": -122.92,
+     "ref_mean": -123.096,
+     "ref_min": -125.713,
+     "ref_max": -120.751
+    },
+    "sinr_db": {
+     "sim": 4.16,
+     "ref_mean": 4.624,
+     "ref_min": 4.12,
+     "ref_max": 5.051
+    },
+    "sir_db": {
+     "sim": 6.51,
+     "ref_mean": 7.252,
+     "ref_min": 6.618,
+     "ref_max": 7.575
+    }
+   },
+   "50": {
+    "coupling_gain_db": {
+     "sim": -120.31,
+     "ref_mean": -120.348,
+     "ref_min": -123.077,
+     "ref_max": -118.088
+    },
+    "sinr_db": {
+     "sim": 5.36,
+     "ref_mean": 5.828,
+     "ref_min": 5.37,
+     "ref_max": 6.341
+    },
+    "sir_db": {
+     "sim": 7.7,
+     "ref_mean": 8.547,
+     "ref_min": 7.796,
+     "ref_max": 8.898
+    }
+   },
+   "55": {
+    "coupling_gain_db": {
+     "sim": -117.6,
+     "ref_mean": -117.546,
+     "ref_min": -120.132,
+     "ref_max": -115.487
+    },
+    "sinr_db": {
+     "sim": 6.7,
+     "ref_mean": 7.202,
+     "ref_min": 6.641,
+     "ref_max": 7.697
+    },
+    "sir_db": {
+     "sim": 8.99,
+     "ref_mean": 9.872,
+     "ref_min": 9.025,
+     "ref_max": 10.35
+    }
+   },
+   "60": {
+    "coupling_gain_db": {
+     "sim": -114.79,
+     "ref_mean": -114.683,
+     "ref_min": -117.27,
+     "ref_max": -113.085
+    },
+    "sinr_db": {
+     "sim": 8.17,
+     "ref_mean": 8.682,
+     "ref_min": 8.055,
+     "ref_max": 9.355
+    },
+    "sir_db": {
+     "sim": 10.44,
+     "ref_mean": 11.319,
+     "ref_min": 10.406,
+     "ref_max": 12.09
+    }
+   },
+   "65": {
+    "coupling_gain_db": {
+     "sim": -111.95,
+     "ref_mean": -111.813,
+     "ref_min": -113.862,
+     "ref_max": -110.382
+    },
+    "sinr_db": {
+     "sim": 9.65,
+     "ref_mean": 10.269,
+     "ref_min": 9.532,
+     "ref_max": 11.383
+    },
+    "sir_db": {
+     "sim": 11.93,
+     "ref_mean": 12.943,
+     "ref_min": 11.912,
+     "ref_max": 14.043
+    }
+   },
+   "70": {
+    "coupling_gain_db": {
+     "sim": -109.22,
+     "ref_mean": -109.089,
+     "ref_min": -110.63,
+     "ref_max": -107.842
+    },
+    "sinr_db": {
+     "sim": 11.46,
+     "ref_mean": 11.996,
+     "ref_min": 11.356,
+     "ref_max": 13.241
+    },
+    "sir_db": {
+     "sim": 13.72,
+     "ref_mean": 14.647,
+     "ref_min": 13.397,
+     "ref_max": 16.241
+    }
+   },
+   "75": {
+    "coupling_gain_db": {
+     "sim": -106.22,
+     "ref_mean": -106.104,
+     "ref_min": -107.66,
+     "ref_max": -104.755
+    },
+    "sinr_db": {
+     "sim": 13.42,
+     "ref_mean": 13.954,
+     "ref_min": 13.011,
+     "ref_max": 15.784
+    },
+    "sir_db": {
+     "sim": 15.67,
+     "ref_mean": 16.502,
+     "ref_min": 15.235,
+     "ref_max": 17.887
+    }
+   },
+   "80": {
+    "coupling_gain_db": {
+     "sim": -103.02,
+     "ref_mean": -102.745,
+     "ref_min": -104.473,
+     "ref_max": -100.903
+    },
+    "sinr_db": {
+     "sim": 15.63,
+     "ref_mean": 16.173,
+     "ref_min": 15.1,
+     "ref_max": 17.853
+    },
+    "sir_db": {
+     "sim": 17.79,
+     "ref_mean": 18.633,
+     "ref_min": 17.42,
+     "ref_max": 19.912
+    }
+   },
+   "85": {
+    "coupling_gain_db": {
+     "sim": -99.19,
+     "ref_mean": -98.824,
+     "ref_min": -100.636,
+     "ref_max": -96.923
+    },
+    "sinr_db": {
+     "sim": 18.21,
+     "ref_mean": 18.72,
+     "ref_min": 17.696,
+     "ref_max": 20.094
+    },
+    "sir_db": {
+     "sim": 20.22,
+     "ref_mean": 20.913,
+     "ref_min": 19.862,
+     "ref_max": 21.993
+    }
+   },
+   "90": {
+    "coupling_gain_db": {
+     "sim": -93.9,
+     "ref_mean": -93.656,
+     "ref_min": -94.734,
+     "ref_max": -91.868
+    },
+    "sinr_db": {
+     "sim": 21.23,
+     "ref_mean": 21.725,
+     "ref_min": 20.739,
+     "ref_max": 23.006
+    },
+    "sir_db": {
+     "sim": 23.0,
+     "ref_mean": 23.379,
+     "ref_min": 22.538,
+     "ref_max": 24.195
+    }
+   },
+   "95": {
+    "coupling_gain_db": {
+     "sim": -86.38,
+     "ref_mean": -85.995,
+     "ref_min": -87.33,
+     "ref_max": -83.351
+    },
+    "sinr_db": {
+     "sim": 24.53,
+     "ref_mean": 24.715,
+     "ref_min": 24.086,
+     "ref_max": 25.092
+    },
+    "sir_db": {
+     "sim": 25.4,
+     "ref_mean": 25.55,
+     "ref_min": 24.815,
+     "ref_max": 25.859
+    }
+   }
+  },
+  "inside_company_range": {
+   "coupling_gain_db": "19/19",
+   "sinr_db": "18/19",
+   "sir_db": "8/19"
+  },
+  "max_abs_dev_from_mean_db": {
+   "coupling_gain_db": 0.52,
+   "sinr_db": 0.64,
+   "sir_db": 1.01
+  }
+ },
+ "UMi": {
+  "n_users": 34200,
+  "percentiles": {
+   "5": {
+    "coupling_gain_db": {
+     "sim": -141.69,
+     "ref_mean": -142.298,
+     "ref_min": -145.955,
+     "ref_max": -140.088
+    },
+    "sinr_db": {
+     "sim": -6.74,
+     "ref_mean": -6.973,
+     "ref_min": -10.405,
+     "ref_max": -5.554
+    },
+    "sir_db": {
+     "sim": -2.14,
+     "ref_mean": -1.685,
+     "ref_min": -2.016,
+     "ref_max": -1.504
+    }
+   },
+   "10": {
+    "coupling_gain_db": {
+     "sim": -135.81,
+     "ref_mean": -136.368,
+     "ref_min": -140.032,
+     "ref_max": -134.845
+    },
+    "sinr_db": {
+     "sim": -3.44,
+     "ref_mean": -3.226,
+     "ref_min": -5.266,
+     "ref_max": -2.511
+    },
+    "sir_db": {
+     "sim": -0.82,
+     "ref_mean": -0.475,
+     "ref_min": -0.862,
+     "ref_max": -0.28
+    }
+   },
+   "15": {
+    "coupling_gain_db": {
+     "sim": -131.83,
+     "ref_mean": -132.363,
+     "ref_min": -135.533,
+     "ref_max": -130.901
+    },
+    "sinr_db": {
+     "sim": -1.8,
+     "ref_mean": -1.571,
+     "ref_min": -2.634,
+     "ref_max": -1.094
+    },
+    "sir_db": {
+     "sim": 0.1,
+     "ref_mean": 0.395,
+     "ref_min": 0.022,
+     "ref_max": 0.545
+    }
+   },
+   "20": {
+    "coupling_gain_db": {
+     "sim": -128.34,
+     "ref_mean": -128.93,
+     "ref_min": -132.093,
+     "ref_max": -127.524
+    },
+    "sinr_db": {
+     "sim": -0.65,
+     "ref_mean": -0.443,
+     "ref_min": -1.492,
+     "ref_max": -0.002
+    },
+    "sir_db": {
+     "sim": 0.88,
+     "ref_mean": 1.222,
+     "ref_min": 0.655,
+     "ref_max": 1.439
+    }
+   },
+   "25": {
+    "coupling_gain_db": {
+     "sim": -125.22,
+     "ref_mean": -125.795,
+     "ref_min": -129.01,
+     "ref_max": -124.054
+    },
+    "sinr_db": {
+     "sim": 0.27,
+     "ref_mean": 0.491,
+     "ref_min": -0.389,
+     "ref_max": 1.033
+    },
+    "sir_db": {
+     "sim": 1.7,
+     "ref_mean": 2.092,
+     "ref_min": 1.547,
+     "ref_max": 2.392
+    }
+   },
+   "30": {
+    "coupling_gain_db": {
+     "sim": -122.38,
+     "ref_mean": -122.914,
+     "ref_min": -126.212,
+     "ref_max": -120.959
+    },
+    "sinr_db": {
+     "sim": 1.12,
+     "ref_mean": 1.393,
+     "ref_min": 0.595,
+     "ref_max": 2.014
+    },
+    "sir_db": {
+     "sim": 2.56,
+     "ref_mean": 3.0,
+     "ref_min": 2.3,
+     "ref_max": 3.438
+    }
+   },
+   "35": {
+    "coupling_gain_db": {
+     "sim": -119.71,
+     "ref_mean": -120.278,
+     "ref_min": -123.356,
+     "ref_max": -118.394
+    },
+    "sinr_db": {
+     "sim": 2.0,
+     "ref_mean": 2.321,
+     "ref_min": 1.612,
+     "ref_max": 2.804
+    },
+    "sir_db": {
+     "sim": 3.5,
+     "ref_mean": 3.968,
+     "ref_min": 3.124,
+     "ref_max": 4.493
+    }
+   },
+   "40": {
+    "coupling_gain_db": {
+     "sim": -117.08,
+     "ref_mean": -117.638,
+     "ref_min": -120.477,
+     "ref_max": -115.473
+    },
+    "sinr_db": {
+     "sim": 2.99,
+     "ref_mean": 3.317,
+     "ref_min": 2.607,
+     "ref_max": 3.955
+    },
+    "sir_db": {
+     "sim": 4.48,
+     "ref_mean": 5.012,
+     "ref_min": 4.081,
+     "ref_max": 5.43
+    }
+   },
+   "45": {
+    "coupling_gain_db": {
+     "sim": -114.49,
+     "ref_mean": -115.03,
+     "ref_min": -117.681,
+     "ref_max": -112.822
+    },
+    "sinr_db": {
+     "sim": 4.03,
+     "ref_mean": 4.374,
+     "ref_min": 3.419,
+     "ref_max": 4.901
+    },
+    "sir_db": {
+     "sim": 5.53,
+     "ref_mean": 6.131,
+     "ref_min": 4.863,
+     "ref_max": 6.485
+    }
+   },
+   "50": {
+    "coupling_gain_db": {
+     "sim": -111.82,
+     "ref_mean": -112.23,
+     "ref_min": -114.917,
+     "ref_max": -110.536
+    },
+    "sinr_db": {
+     "sim": 5.19,
+     "ref_mean": 5.535,
+     "ref_min": 4.481,
+     "ref_max": 6.092
+    },
+    "sir_db": {
+     "sim": 6.64,
+     "ref_mean": 7.339,
+     "ref_min": 6.536,
+     "ref_max": 7.787
+    }
+   },
+   "55": {
+    "coupling_gain_db": {
+     "sim": -109.09,
+     "ref_mean": -109.461,
+     "ref_min": -112.262,
+     "ref_max": -107.768
+    },
+    "sinr_db": {
+     "sim": 6.4,
+     "ref_mean": 6.824,
+     "ref_min": 5.822,
+     "ref_max": 7.464
+    },
+    "sir_db": {
+     "sim": 7.89,
+     "ref_mean": 8.59,
+     "ref_min": 7.692,
+     "ref_max": 9.101
+    }
+   },
+   "60": {
+    "coupling_gain_db": {
+     "sim": -106.42,
+     "ref_mean": -106.422,
+     "ref_min": -109.08,
+     "ref_max": -104.399
+    },
+    "sinr_db": {
+     "sim": 7.73,
+     "ref_mean": 8.192,
+     "ref_min": 7.203,
+     "ref_max": 8.83
+    },
+    "sir_db": {
+     "sim": 9.28,
+     "ref_mean": 9.937,
+     "ref_min": 9.064,
+     "ref_max": 10.628
+    }
+   },
+   "65": {
+    "coupling_gain_db": {
+     "sim": -103.35,
+     "ref_mean": -103.226,
+     "ref_min": -105.63,
+     "ref_max": -101.097
+    },
+    "sinr_db": {
+     "sim": 9.18,
+     "ref_mean": 9.651,
+     "ref_min": 8.67,
+     "ref_max": 10.261
+    },
+    "sir_db": {
+     "sim": 10.71,
+     "ref_mean": 11.441,
+     "ref_min": 10.507,
+     "ref_max": 12.215
+    }
+   },
+   "70": {
+    "coupling_gain_db": {
+     "sim": -100.16,
+     "ref_mean": -99.864,
+     "ref_min": -102.205,
+     "ref_max": -98.028
+    },
+    "sinr_db": {
+     "sim": 10.76,
+     "ref_mean": 11.323,
+     "ref_min": 10.252,
+     "ref_max": 11.958
+    },
+    "sir_db": {
+     "sim": 12.35,
+     "ref_mean": 13.043,
+     "ref_min": 11.843,
+     "ref_max": 13.953
+    }
+   },
+   "75": {
+    "coupling_gain_db": {
+     "sim": -96.58,
+     "ref_mean": -96.186,
+     "ref_min": -98.595,
+     "ref_max": -94.452
+    },
+    "sinr_db": {
+     "sim": 12.66,
+     "ref_mean": 13.143,
+     "ref_min": 11.99,
+     "ref_max": 13.819
+    },
+    "sir_db": {
+     "sim": 14.14,
+     "ref_mean": 14.928,
+     "ref_min": 13.958,
+     "ref_max": 15.696
+    }
+   },
+   "80": {
+    "coupling_gain_db": {
+     "sim": -92.64,
+     "ref_mean": -92.222,
+     "ref_min": -95.032,
+     "ref_max": -90.129
+    },
+    "sinr_db": {
+     "sim": 14.71,
+     "ref_mean": 15.261,
+     "ref_min": 14.115,
+     "ref_max": 16.001
+    },
+    "sir_db": {
+     "sim": 16.22,
+     "ref_mean": 16.997,
+     "ref_min": 16.013,
+     "ref_max": 17.75
+    }
+   },
+   "85": {
+    "coupling_gain_db": {
+     "sim": -87.95,
+     "ref_mean": -87.605,
+     "ref_min": -89.974,
+     "ref_max": -86.165
+    },
+    "sinr_db": {
+     "sim": 17.07,
+     "ref_mean": 17.769,
+     "ref_min": 16.321,
+     "ref_max": 18.602
+    },
+    "sir_db": {
+     "sim": 18.54,
+     "ref_mean": 19.439,
+     "ref_min": 18.305,
+     "ref_max": 20.402
+    }
+   },
+   "90": {
+    "coupling_gain_db": {
+     "sim": -82.38,
+     "ref_mean": -82.047,
+     "ref_min": -83.64,
+     "ref_max": -80.367
+    },
+    "sinr_db": {
+     "sim": 20.03,
+     "ref_mean": 20.713,
+     "ref_min": 19.278,
+     "ref_max": 22.056
+    },
+    "sir_db": {
+     "sim": 21.3,
+     "ref_mean": 22.092,
+     "ref_min": 20.949,
+     "ref_max": 23.482
+    }
+   },
+   "95": {
+    "coupling_gain_db": {
+     "sim": -75.23,
+     "ref_mean": -74.788,
+     "ref_min": -77.186,
+     "ref_max": -73.531
+    },
+    "sinr_db": {
+     "sim": 23.46,
+     "ref_mean": 23.938,
+     "ref_min": 22.841,
+     "ref_max": 24.686
+    },
+    "sir_db": {
+     "sim": 24.42,
+     "ref_mean": 24.85,
+     "ref_min": 23.855,
+     "ref_max": 25.565
+    }
+   }
+  },
+  "inside_company_range": {
+   "coupling_gain_db": "19/19",
+   "sinr_db": "19/19",
+   "sir_db": "18/19"
+  },
+  "max_abs_dev_from_mean_db": {
+   "coupling_gain_db": 0.61,
+   "sinr_db": 0.7,
+   "sir_db": 0.9
+  }
+ }
+}
