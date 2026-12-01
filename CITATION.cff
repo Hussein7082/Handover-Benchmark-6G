@@ -4,9 +4,11 @@ title: "Handover-Benchmark-6G"
 authors:
   - family-names: Taleb
     given-names: Hussein
-    affiliation: "Lebanese International University"
+    affiliation: "School of Arts and Sciences, Lebanese International University, Beirut, Lebanon"
   - family-names: Ballout
     given-names: Ali
+  - family-names: Badereldine
+    given-names: Kamil
   - family-names: Medlej
     given-names: Ali
 version: "1.0"
@@ -20,6 +22,8 @@ preferred-citation:
       given-names: Hussein
     - family-names: Ballout
       given-names: Ali
+    - family-names: Badereldine
+      given-names: Kamil
     - family-names: Medlej
       given-names: Ali
   year: 2026
